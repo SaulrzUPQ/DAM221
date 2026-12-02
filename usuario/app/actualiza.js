@@ -1,5 +1,5 @@
-import ActualizaUsuariosScreen from "../screens/ActualizarUsuarioScreen";
+import ActualizarUsuarioScreen from "../screens/ActualizarUsuarioScreen";
 
-export default function Actualiza() {
-  return <ActualizaUsuariosScreen />
+export default function actualiza() {
+  return <ActualizarUsuarioScreen />
 }

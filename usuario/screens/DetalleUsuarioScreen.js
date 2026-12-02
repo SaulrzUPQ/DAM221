@@ -1,20 +1,16 @@
 import React, { useState } from 'react';
 import { SafeAreaView,View,Text,StyleSheet,Pressable,Modal,} from 'react-native';
-import {useLocalSearchParams, router} from 'expo-router';
+import {useLocalSearchParams,router} from "expo-router";
 
 export default function DetalleUsuarioScreen() {
 
   const { id, nombre, edad } = useLocalSearchParams();
-  
   const actualizarUsuario = () => {
-    router.push({ pathname: '/actualiza', 
-      params: { id:id, nombre:nombre, edad:edad }
+    router.push({
+        pathname: "/actualiza",
+        params: {id: id, nombre: nombre, edad: edad }
     })
-  }; 
-
-
-
-
+  };
 
 
 
